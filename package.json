@@ -1,0 +1,16 @@
+{
+  "name": "movement_tracker",
+  "version": "1.0.0",
+  "description": "",
+  "main": "movement-tracker/src/main/main.js",
+  "scripts": {
+    "start": "cd movement-tracker && electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^40.7.0"
+  }
+}

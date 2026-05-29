@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movement Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="overlay">
+        <!-- Draggable title bar -->
+        <div id="titlebar">
+            <div id="legend">
+                <span class="legend-item"><span class="swatch a-key"></span> A Key</span>
+                <span class="legend-item"><span class="swatch d-key"></span> D Key</span>
+                <span class="legend-item"><span class="dot click-dot"></span> Click</span>
+            </div>
+            <div id="status">Recording - 0.00s</div>
+            <div id="controls">
+                <button id="pauseBtn" title="Pause/Resume (P)">⏸</button>
+                <button id="resetBtn" title="Reset (R)">↺</button>
+                <button id="minimizeBtn" title="Minimize">—</button>
+                <button id="closeBtn" title="Close">✕</button>
+            </div>
+        </div>
+        <!-- Timeline canvas -->
+        <canvas id="timeline"></canvas>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
