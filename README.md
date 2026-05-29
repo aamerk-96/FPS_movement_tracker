@@ -2,6 +2,8 @@
 
 An Electron overlay app for Valorant that tracks A/D key presses and mouse clicks to help practice counter-strafing and deadzoning (inspired by noted).
 
+![Demo](demo.png)
+
 ## Setup
 
 ```bash
